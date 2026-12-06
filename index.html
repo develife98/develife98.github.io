@@ -275,11 +275,22 @@ section{
   color:#cbd5e1;
 }
 
+.store-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 18px;
+  margin-top:12px;
+}
+
 .store-link{
   display:inline-block;
-  margin-top:12px;
   color:#67e8f9;
   font-weight:800;
+  text-decoration:none;
+}
+
+.store-link:hover{
+  text-decoration:underline;
 }
 
 .genre-title{
@@ -502,26 +513,26 @@ footer{
 <section id="apps">
   <h2 class="section-title">Apps</h2>
 <!-- APPS:START -->
-  <p class="section-subtitle">App Storeで配信中の30本</p>
+  <p class="section-subtitle">App Storeで配信中の29本（うち2本はGoogle Playでも配信中）</p>
   <div class="features">
-      <a class="feature glass" href="https://apps.apple.com/jp/app/id6465683275" target="_blank" rel="noopener">
+      <div class="feature glass">
         <img class="feature-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/13/38/051338b2-13f6-5e88-e546-de0bb926de26/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" alt="超レバブル のアイコン" loading="lazy">
         <div>
           <span class="feature-label">主力アプリ</span>
           <h3>超レバブル</h3>
           <p>レバブルを引き寄せろ。1/199で超レバブル発生、継続率75％の確変モードも搭載。</p>
-          <span class="store-link">App Storeで見る →</span>
+          <div class="store-links"><a class="store-link" href="https://apps.apple.com/jp/app/id6465683275" target="_blank" rel="noopener">App Store（iPhone）→</a><a class="store-link" href="https://play.google.com/store/apps/details?id=com.develife98.rebaburu" target="_blank" rel="noopener">Google Play（Android）→</a></div>
         </div>
-      </a>
-      <a class="feature glass" href="https://apps.apple.com/jp/app/id6445875188" target="_blank" rel="noopener">
+      </div>
+      <div class="feature glass">
         <img class="feature-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/05/a3/fd05a3b9-712c-9e6f-1d5d-68c54c602589/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg" alt="ビタ押し７ のアイコン" loading="lazy">
         <div>
           <span class="feature-label">主力アプリ</span>
           <h3>ビタ押し７</h3>
           <p>超えろ、機械割の地平線。赤7をどれだけ中央に止められるか、全国ランキングで競う。</p>
-          <span class="store-link">App Storeで見る →</span>
+          <div class="store-links"><a class="store-link" href="https://apps.apple.com/jp/app/id6445875188" target="_blank" rel="noopener">App Store（iPhone）→</a><a class="store-link" href="https://play.google.com/store/apps/details?id=com.develife98.stopthe7" target="_blank" rel="noopener">Google Play（Android）→</a></div>
         </div>
-      </a>
+      </div>
   </div>
   <h3 class="genre-title">パチスロ系</h3>
   <div class="apps">
@@ -553,13 +564,6 @@ footer{
             <p>画面に現れる神の弟子っぽい化け物をタップで倒し続けて完全勝利しよう！</p>
           </div>
         </a>
-        <a class="app-card glass" href="https://apps.apple.com/jp/app/id6449496512" target="_blank" rel="noopener">
-          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/62/e1/0062e1a0-56ba-15df-6f10-5ff532cace35/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" alt="中段チェリー暴走 - 特化ゾーンでストック積み上げRUSH のアイコン" loading="lazy">
-          <div>
-            <h4>中段チェリー暴走 - 特化ゾーンでストック積み上げRUSH</h4>
-            <p>中段チェリーが暴走する、一撃爽快スロットゲーム！</p>
-          </div>
-        </a>
         <a class="app-card glass" href="https://apps.apple.com/jp/app/id6467124679" target="_blank" rel="noopener">
           <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/b4/15/f1/b415f1ae-fc91-5884-5596-8cd4ac8fecff/AppIcon-0-0-1x_U007ephone-0-85-220.png/100x100bb.jpg" alt="とある遊戯台の名言出題 -パチンコ・パチスロセリフクイズ- のアイコン" loading="lazy">
           <div>
@@ -568,10 +572,17 @@ footer{
           </div>
         </a>
         <a class="app-card glass" href="https://apps.apple.com/jp/app/id1583786887" target="_blank" rel="noopener">
-          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9e/34/50/9e3450c8-9b5f-1f71-c28d-dee1111e915a/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg" alt="NoriNavi -パチンコ・パチスロ ノリ打ち収支計算- のアイコン" loading="lazy">
+          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/3c/7e/8a3c7ec1-7fec-46d5-e166-0639dc11d4e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" alt="ノリ打ち収支はいくら？ -パチンコもスロットも一気に自動計算 のアイコン" loading="lazy">
           <div>
-            <h4>NoriNavi -パチンコ・パチスロ ノリ打ち収支計算-</h4>
-            <p>パチンコ・パチスロの2人用のノリ打ち収支結果を1クリックで表示します。</p>
+            <h4>ノリ打ち収支はいくら？ -パチンコもスロットも一気に自動計算</h4>
+            <p>ノリ打ちの収支計算と精算を、これひとつで。</p>
+          </div>
+        </a>
+        <a class="app-card glass" href="https://apps.apple.com/jp/app/id6449496512" target="_blank" rel="noopener">
+          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/62/e1/0062e1a0-56ba-15df-6f10-5ff532cace35/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" alt="中段チェリー暴走 - 特化ゾーンでストック積み上げRUSH のアイコン" loading="lazy">
+          <div>
+            <h4>中段チェリー暴走 - 特化ゾーンでストック積み上げRUSH</h4>
+            <p>中段チェリーが暴走する、一撃爽快スロットゲーム！</p>
           </div>
         </a>
   </div>
@@ -598,18 +609,18 @@ footer{
             <p>ゲーム開始と同時に毎回ランダムに現れる１〜９までの数字を順番にタップしましょう。いかに早くタップ完了出来るか、という時間…</p>
           </div>
         </a>
-        <a class="app-card glass" href="https://apps.apple.com/jp/app/id1640071132" target="_blank" rel="noopener">
-          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4e/07/e3/4e07e323-3120-c8a4-50c3-ce41f6fd5fe9/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg" alt="色当てゲーム のアイコン" loading="lazy">
-          <div>
-            <h4>色当てゲーム</h4>
-            <p>１００種類以上の色が表示されるので、４択から正しい色の名前を選択してください。</p>
-          </div>
-        </a>
         <a class="app-card glass" href="https://apps.apple.com/jp/app/id6730122320" target="_blank" rel="noopener">
           <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/d2/19/e7d21919-458f-9a39-e30b-3cc516b0f3d3/AppIcon-0-0-1x_U007ephone-0-85-220.png/100x100bb.jpg" alt="電流イライラボール のアイコン" loading="lazy">
           <div>
             <h4>電流イライラボール</h4>
             <p>ボールでボールを押しましょう。</p>
+          </div>
+        </a>
+        <a class="app-card glass" href="https://apps.apple.com/jp/app/id1640071132" target="_blank" rel="noopener">
+          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/4e/07/e3/4e07e323-3120-c8a4-50c3-ce41f6fd5fe9/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg" alt="色当てゲーム のアイコン" loading="lazy">
+          <div>
+            <h4>色当てゲーム</h4>
+            <p>１００種類以上の色が表示されるので、４択から正しい色の名前を選択してください。</p>
           </div>
         </a>
   </div>
@@ -629,18 +640,18 @@ footer{
             <p>シンプルなのに、やり込むほど奥が深い数字パズル。</p>
           </div>
         </a>
-        <a class="app-card glass" href="https://apps.apple.com/jp/app/id6503454516" target="_blank" rel="noopener">
-          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/28/51/2328511c-364a-3730-02a9-848dac58b878/AppIcon-0-0-1x_U007ephone-0-85-220.png/100x100bb.jpg" alt="激ムズ1人神経衰弱 のアイコン" loading="lazy">
-          <div>
-            <h4>激ムズ1人神経衰弱</h4>
-            <p>1人用の神経衰弱です。</p>
-          </div>
-        </a>
         <a class="app-card glass" href="https://apps.apple.com/jp/app/id6560121832" target="_blank" rel="noopener">
           <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/ec/51/26ec51b3-72b2-995a-81e5-41be01d765c9/AppIcon-0-0-1x_U007ephone-0-sRGB-85-220.png/100x100bb.jpg" alt="全日本統一暗算バトル のアイコン" loading="lazy">
           <div>
             <h4>全日本統一暗算バトル</h4>
             <p>足す引く掛ける割る、四則演算をどれだけ正確に・素早く解くことが出来るかを競うアプリです。</p>
+          </div>
+        </a>
+        <a class="app-card glass" href="https://apps.apple.com/jp/app/id6503454516" target="_blank" rel="noopener">
+          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/28/51/2328511c-364a-3730-02a9-848dac58b878/AppIcon-0-0-1x_U007ephone-0-85-220.png/100x100bb.jpg" alt="激ムズ1人神経衰弱 のアイコン" loading="lazy">
+          <div>
+            <h4>激ムズ1人神経衰弱</h4>
+            <p>1人用の神経衰弱です。</p>
           </div>
         </a>
         <a class="app-card glass" href="https://apps.apple.com/jp/app/id6503212333" target="_blank" rel="noopener">
@@ -681,13 +692,6 @@ footer{
             <p>願いを込めて、あらゆる苦悩を最速で振り払おう！</p>
           </div>
         </a>
-        <a class="app-card glass" href="https://apps.apple.com/jp/app/id1642031482" target="_blank" rel="noopener">
-          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/f3/a1/ba/f3a1ba5d-8233-e47d-de7b-a603a9d8ea4c/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg" alt="連打de横跳び のアイコン" loading="lazy">
-          <div>
-            <h4>連打de横跳び</h4>
-            <p>10秒間、左右交互にボタンを連打し続けよう！</p>
-          </div>
-        </a>
   </div>
   <h3 class="genre-title">子ども向け</h3>
   <div class="apps">
@@ -698,18 +702,18 @@ footer{
             <p>ポン吉の指示通りに、あとだしじゃんけんをするゲームです</p>
           </div>
         </a>
-        <a class="app-card glass" href="https://apps.apple.com/jp/app/id6455304100" target="_blank" rel="noopener">
-          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ce/47/d6/ce47d64f-5c7a-a39f-2dba-4b7e2389a08f/AppIcon-1x_U007ephone-P3-85-220.png/100x100bb.jpg" alt="はたあげ！うそくん・ほんとくん のアイコン" loading="lazy">
-          <div>
-            <h4>はたあげ！うそくん・ほんとくん</h4>
-            <p>ほんとくんとうそくんが登場します。ほんとくんの場合は旗を上げている通りに、うそくんの場合は上げている旗と逆に、赤と白の旗…</p>
-          </div>
-        </a>
         <a class="app-card glass" href="https://apps.apple.com/jp/app/id6443506517" target="_blank" rel="noopener">
           <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d5/12/1b/d5121b6c-ba10-6d6b-8a6c-88c5f07ef30e/AppIcon-1x_U007emarketing-0-5-0-P3-85-220.png/100x100bb.jpg" alt="ばいきんをやっつけろ！ のアイコン" loading="lazy">
           <div>
             <h4>ばいきんをやっつけろ！</h4>
             <p>お医者さん先生を助けるために、ひたすらでてくるばいきんをタップしてやっつけよう！</p>
+          </div>
+        </a>
+        <a class="app-card glass" href="https://apps.apple.com/jp/app/id6455304100" target="_blank" rel="noopener">
+          <img class="app-icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ce/47/d6/ce47d64f-5c7a-a39f-2dba-4b7e2389a08f/AppIcon-1x_U007ephone-P3-85-220.png/100x100bb.jpg" alt="はたあげ！うそくん・ほんとくん のアイコン" loading="lazy">
+          <div>
+            <h4>はたあげ！うそくん・ほんとくん</h4>
+            <p>ほんとくんとうそくんが登場します。ほんとくんの場合は旗を上げている通りに、うそくんの場合は上げている旗と逆に、赤と白の旗…</p>
           </div>
         </a>
   </div>
